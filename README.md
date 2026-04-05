@@ -30,8 +30,11 @@
 - Fastboot (for auto-root .img feature)
 
 ## Installation
-- ADB for windows - already in makeADBsimple folder (installed)
-- 
+1. Clone the repo or download ZIP
+2. Install Python 3.x (make sure to check "Add Python to PATH" on Windows)
+3. Open terminal / cmd in the folder
+4. Run the script: `python makeadbsimple.py`
+5. Done
 
 ## Guide from the script (EN, RU)
 
@@ -103,3 +106,9 @@ RU: Авторут автоматически прошьёт ваше устро
 
 ВНИМАНИЕ: Это перезагрузит устройство в TWRP recovery. Убедитесь что TWRP установлен.
 
+## How does it work?
+
+This script uses ADB (Android Debug Bridge) to communicate with your Android device.
+ADB is included in the repo for Windows users. Linux users need to install it manually.
+The script sends ADB commands to your device via USB or Wi-Fi and provides a simple CLI interface to control it.
+Auto-root feature reboots your device into TWRP recovery and flashes the specified .zip file via ADB, or flashes .img via fastboot.
