@@ -19,7 +19,7 @@
 ## Reminders
  > This script was made without any serious intentions 
 > 
- > This script works on termux (cli a little bit buggy, but that alright. usb connect will not work, also does not work with otg usb cabel because adb has no support for it)
+ > This script works on termux (cli a little bit buggy, but that alright. usb connect will not work, also does not work with otg usb cable because adb has no support for it)
 > 
  > Auto-root works only in USB connect mode 
 
